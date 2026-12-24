@@ -12,7 +12,7 @@ Please include your iPhone model, iOS version and {{ site.app }} version. Leave 
 
 Open {{ site.app }}, tap the lock row, then **Turn off blocking**. Your goals and progress stay.
 
-If that does not work, open iOS Settings, then Screen Time, then Apps with Screen Time Access, and turn off {{ site.app }}. Then open {{ site.app }} once.
+If that does not work, open iOS Settings, then Screen Time, then Apps with Screen Time Access, and turn off {{ site.app }}. Then open {{ site.app }} once. Blocking turns back on when you allow access again.
 
 ## Getting started
 
@@ -24,9 +24,9 @@ A goal app cannot also be a blocked app. With app-time goals, pick individual ap
 
 ## Common questions
 
-**I finished my goal but the app is still blocked.** Screen Time reports usage in steps and can be late. Wait a minute, then open {{ site.app }} to refresh. If you chose **All goals**, every goal has to be done.
+**I finished my goal but the app is still blocked.** Screen Time reports usage in steps and can be late. Wait a minute or two, then try the app again. If you chose **All goals**, every goal has to be done.
 
-**My workout or mindful session is missing.** Check that it appears in Apple Health, then open {{ site.app }} and refresh. Workouts count once they have ended. Mindful sessions typed in by hand do not count. If you chose specific workout types, only those count.
+**My workout or mindful session is missing.** Check that it appears in Apple Health, then open {{ site.app }} and refresh. Workouts count once they have ended. Workouts, steps and mindful sessions typed in by hand do not count. A session that crosses midnight is split between the two days. If you chose specific workout types, only those count.
 
 **{{ site.app }} says "No activity yet".** Record an activity, or check {{ site.app }}'s access in the Health app under your profile. iOS does not tell {{ site.app }} whether you declined access. You can add the goal anyway. It stays at zero until activity appears.
 
@@ -38,10 +38,12 @@ A goal app cannot also be a blocked app. With app-time goals, pick individual ap
 
 **What is Goals + earned time?** Only activity beyond each target earns minutes. They are banked until your goals are met.
 
+**How many apps can I block?** Up to 50, plus 50 websites. That is a Screen Time limit. If no goal counts time in apps, you can block whole categories instead.
+
 **Can I block only at certain times?** Yes. Open **Schedule**, then set hours and days. A window that passes midnight belongs to the day it starts.
 
 **How do I read History?** Tap the calendar on the home screen. A filled circle means you met the daily goal rule. A dashed circle means you missed it. An open lock marks an early unblock, even if you met your goals later. Tap a date to see the details. Blank dates have no recorded result. Earned time alone has no daily target.
 
-**The widget looks out of date.** iOS decides when widgets refresh. Opening {{ site.app }} asks for an update.
+**The widget looks out of date.** iOS decides when widgets refresh. {{ site.app }} asks for an update whenever your progress changes.
 
 **How do I delete my data?** In {{ site.app }}, tap the settings button, then **Settings**, then **Erase {{ site.app }} data**. This also turns off blocking. {{ site.app }} has no account, and we hold no copy. See the [privacy policy](../privacy/).

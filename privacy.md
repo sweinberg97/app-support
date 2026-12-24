@@ -19,9 +19,10 @@ Effective December 24, 2026
 - step counts
 - workouts: type, start, end and duration
 - Exercise Minutes
-- mindful sessions: start, end, the app that recorded them and whether they were entered by hand
+- mindful sessions: start, end and the app that recorded them
+- whether any of these were entered by hand, because those do not count
 
-{{ site.app }} uses these to work out today's progress, avoid counting the same minutes twice, and unlock apps or add earned time. It also checks which apps have recorded that kind of data, so you can connect the goal and choose sources. {{ site.app }} saves the day's total, not the individual records. It never writes to Apple Health.
+{{ site.app }} uses these to work out today's and yesterday's progress, avoid counting the same minutes twice, and unlock apps or add earned time. It also checks which apps have recorded that kind of data, so you can connect the goal and choose sources. {{ site.app }} saves the day's total, not the individual records. It never writes to Apple Health.
 
 **What you set up.** {{ site.app }} stores your goal names and targets, the mindfulness apps you choose, today's progress, time earned and spent, your schedule and your blocking settings. If you used page goals in an earlier version, it also stores the book titles and page numbers you entered.
 
@@ -44,7 +45,7 @@ Some things happen outside {{ site.app }}:
 
 ## How long it is kept, and how to delete it
 
-Daily progress, earned time and spent time reset when a new day starts. History keeps each recorded day’s goal count, how many you met, whether you met your goal rule and the time you first chose to unblock early, if you did. These summaries stay on this iPhone until you erase the app’s data. If your saved file is ever damaged and you choose **Start fresh**, the old file stays on your iPhone until you erase {{ site.app }}'s data. Goals and settings stay until you change or remove them.
+Daily progress, earned time and spent time reset when a new day starts. {{ site.app }} keeps the goals and totals of up to three earlier days, so that late activity and travel across time zones are counted correctly. History keeps each recorded day’s goal count, how many you met, whether you met your goal rule and the time you first chose to unblock early, if you did. These summaries stay on this iPhone until you erase the app’s data. If your saved file is ever damaged and you choose **Start fresh**, the old file stays on your iPhone until you erase {{ site.app }}'s data. Goals and settings stay until you change or remove them.
 
 In {{ site.app }}, tap the settings button, then **Settings**, then **Erase {{ site.app }} data**. This turns off blocking and deletes your goals, app choices, progress and history. You can then delete the app. We hold no copy. Your Apple Health records are not affected.
 
