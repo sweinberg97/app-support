@@ -44,9 +44,9 @@ Some things happen outside {{ site.app }}:
 
 ## How long it is kept, and how to delete it
 
-Daily progress, earned time and spent time reset when a new day starts. {{ site.app }} keeps no history of earlier days. If your saved file is ever damaged and you choose **Start fresh**, the old file stays on your iPhone until you erase {{ site.app }}'s data. Goals and settings stay until you change or remove them.
+Daily progress, earned time and spent time reset when a new day starts. History keeps each recorded day’s goal count, how many you met, whether you met your goal rule and the time you first chose to unblock early, if you did. These summaries stay on this iPhone until you erase the app’s data. If your saved file is ever damaged and you choose **Start fresh**, the old file stays on your iPhone until you erase {{ site.app }}'s data. Goals and settings stay until you change or remove them.
 
-In {{ site.app }}, tap the settings button, then **Settings**, then **Erase {{ site.app }} data**. This turns off blocking and deletes your goals, app choices and progress. You can then delete the app. We hold no copy. Your Apple Health records are not affected.
+In {{ site.app }}, tap the settings button, then **Settings**, then **Erase {{ site.app }} data**. This turns off blocking and deletes your goals, app choices, progress and history. You can then delete the app. We hold no copy. Your Apple Health records are not affected.
 
 ## Changing your mind
 

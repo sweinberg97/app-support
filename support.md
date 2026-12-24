@@ -40,6 +40,8 @@ A goal app cannot also be a blocked app. With app-time goals, pick individual ap
 
 **Can I block only at certain times?** Yes. Open **Schedule**, then set hours and days. A window that passes midnight belongs to the day it starts.
 
+**How do I read History?** Tap the calendar on the home screen. A filled circle means you met the daily goal rule. A dashed circle means you missed it. An open lock marks an early unblock, even if you met your goals later. Tap a date to see the details. Blank dates have no recorded result. Earned time alone has no daily target.
+
 **The widget looks out of date.** iOS decides when widgets refresh. Opening {{ site.app }} asks for an update.
 
 **How do I delete my data?** In {{ site.app }}, tap the settings button, then **Settings**, then **Erase {{ site.app }} data**. This also turns off blocking. {{ site.app }} has no account, and we hold no copy. See the [privacy policy](../privacy/).
